@@ -26,7 +26,9 @@ git rebase develop
 
 There might (and there will be) conflicts. 
 Always make sure the old .js files are matched to the new .ts files (sometimes git will understand the renaming, sometimes it won't). 
-Then if you have new .js files that have not been converted yet, use the codemod.
+Then if you have new .js files that have not been converted yet, use the codemod.  
+Make sure to fix the old flow types.  
+Always run `yarn build` to make sure there are no compilation errors.
 
 ### Code mod
 
