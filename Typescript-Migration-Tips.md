@@ -18,9 +18,9 @@ Here are the steps to make your current PR work with the new TypeScript Migratio
 
 ```bash
 git checkout develop
-git pull upstream develop
+git pull upstream master
 git checkout your-branch
-git rebase develop
+git rebase master
 ```
 #### Conflicts
 
